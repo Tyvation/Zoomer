@@ -103,6 +103,33 @@ function config_ui.create_config_tab()
                             })
                         }}
                     }},
+                    -- Options Menu Scale row
+                    { n = G.UIT.R, config = { align = 'cm', padding = 0.1}, nodes = {
+                        { n = G.UIT.C, config = { minw = 0.5 }},
+                        { n = G.UIT.C, config = { align = 'cl', minw = 4, padding = 0.1 }, nodes = {
+                            { n = G.UIT.R, nodes = {
+                                { n = G.UIT.T, config = { text = locale.translate('ct_OptionsMenu'), scale = 0.4, colour = G.C.UI.TEXT_LIGHT }},
+                            }},
+                            { n = G.UIT.R, nodes = {
+                                { n = G.UIT.T, config = { text = locale.translate('cti_OptionsMenu'), scale = 0.3, colour = G.C.UI.TEXT_LIGHT }}
+                            }}
+                        }},
+                        { n = G.UIT.C, config = { align = 'cm', minw = 5 }, nodes = {
+                            create_option_cycle({
+                                scale = 0.8,
+                                w = 4,
+                                options = SCALE_OPTIONS,
+                                opt_callback = 'zoomer_cycle_options_menu_scale',
+                                current_option = (function()
+                                    for i, option in ipairs(SCALE_OPTIONS) do
+                                        if option == config.options_menu_scale then return i end
+                                    end
+                                    return 3
+                                end)(),
+                                colour = G.C.RED
+                            })
+                        }}
+                    }},
                     -- Hide Card Buttons row
                     { n = G.UIT.R, config = { align = 'cm', padding = 0.1 }, nodes = {
                         { n = G.UIT.C, config = { minw = 0.5 }},

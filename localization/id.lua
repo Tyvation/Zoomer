@@ -24,10 +24,12 @@ return {
 			ct_Tooltip = "Skala tooltip kartu",
 			ct_GameButton = "Skala tombol game",
 			ct_MainMenu = "Skala menu utama",
+			ct_OptionsMenu = "Skala Menu Pilihan",
 			ct_HideCardButton = "Sembunyikan tombol kartu",
 			cti_Tooltip = "Skalakan jendela tooltip",
 			cti_GameButton = "Skalakan tombol game",
 			cti_MainMenu = "Skalakan tombol menu utama",
+			cti_OptionsMenu = "Jendela opsi skala",
 			cti_HideCardButton = "Sembunyikan tombol beli/jual/gunakan",
 		}
 	}

@@ -24,10 +24,12 @@ return {
 			ct_Tooltip = "Scala tooltip delle carte",
 			ct_GameButton = "Scala pulsanti di gioco",
 			ct_MainMenu = "Scala menu principale",
+			ct_OptionsMenu = "Opzioni Menu Scala",
 			ct_HideCardButton = "Nascondi pulsanti carte",
 			cti_Tooltip = "Scala finestra tooltip",
 			cti_GameButton = "Scala pulsanti di gioco",
 			cti_MainMenu = "Scala pulsanti menu principale",
+			cti_OptionsMenu = "Scala finestra delle opzioni",
 			cti_HideCardButton = "Nascondi pulsanti compra/vendi/usa",
 		}
 	}

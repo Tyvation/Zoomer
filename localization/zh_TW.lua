@@ -24,10 +24,12 @@ return {
 			ct_Tooltip = "卡片提示縮放",
 			ct_GameButton = "遊戲內按鈕縮放",
 			ct_MainMenu = "主選單縮放",
+			ct_OptionsMenu = "選項選單比例",
 			ct_HideCardButton = "隱藏卡片按鈕縮放",
 			cti_Tooltip = "縮放提示文字視窗",
 			cti_GameButton = "縮放遊戲中的按鈕",
 			cti_MainMenu = "縮放主選單按鈕",
+			cti_OptionsMenu = "縮放選項視窗",
 			cti_HideCardButton = "隱藏購買/賣出/使用按鈕",
 		}
 	}
