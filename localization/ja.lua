@@ -24,10 +24,12 @@ return {
 			ct_Tooltip = "カードツールチップの拡大",
 			ct_GameButton = "ゲームボタンの拡大",
 			ct_MainMenu = "メインメニューの拡大",
+			ct_OptionsMenu = "オプションメニューのスケール",
 			ct_HideCardButton = "カードボタンを隠す",
 			cti_Tooltip = "ツールチップウィンドウを拡大",
 			cti_GameButton = "ゲームボタンを拡大",
 			cti_MainMenu = "メインメニューボタンを拡大",
+			cti_OptionsMenu = "ズームオプションウィンドウ",
 			cti_HideCardButton = "購入/売却/使用ボタンを隠す",
 		}
 	}

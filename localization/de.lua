@@ -24,10 +24,12 @@ return {
 			ct_Tooltip = "Karten-Tooltip-Skalierung",
 			ct_GameButton = "Spiel-Button-Skalierung",
 			ct_MainMenu = "Hauptmenü-Skalierung",
+			ct_OptionsMenu = "Optionen Menü Skala",
 			ct_HideCardButton = "Karten-Button ausblenden",
 			cti_Tooltip = "Tooltip-Fenster skalieren",
 			cti_GameButton = "Spiel-Buttons skalieren",
 			cti_MainMenu = "Hauptmenü-Buttons skalieren",
+			cti_OptionsMenu = "Optionsfenster vergrößern",
 			cti_HideCardButton = "Kaufen/Verkaufen/Benutzen-Buttons ausblenden",
 		}
 	}

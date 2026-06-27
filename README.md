@@ -5,9 +5,11 @@
 ![Zoomer Preview](images/comp0.jpg)  
 ![Zoomer Preview](images/comp1.jpg)  
 ![Zoomer Preview](images/comp2.jpg)  
+![Zoomer Preview](images/comp3.jpg)  
+![Zoomer Preview](images/comp4.jpg)  
 *A comparison of default UI vs. scaled UI using Zoomer.*
 
-![Zoomer Preview](images/configt.png) 
+![Zoomer Preview](images/configg.png) 
 *Configurable settings*
 ---
 
@@ -24,6 +26,7 @@ Ideal for Steam Deck, mobile, or anyone who prefers a more readable and accessib
   - Tooltip scaling
   - Game button scaling
   - Main menu scaling
+  - Option menu scaling
   - Buy/sell/use button scaling
 
 - ⚙️ **Fully configurable via in-game menu**

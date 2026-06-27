@@ -24,10 +24,12 @@ return {
 			ct_Tooltip = "Kaart tooltip schaal",
 			ct_GameButton = "Spelknop schaal",
 			ct_MainMenu = "Hoofdmenu schaal",
+			ct_OptionsMenu = "Opties Menuschaal",
 			ct_HideCardButton = "Kaartknop verbergen",
 			cti_Tooltip = "Tooltip venster schalen",
 			cti_GameButton = "Spelknoppen schalen",
 			cti_MainMenu = "Hoofdmenu knoppen schalen",
+			cti_OptionsMenu = "Het venster van de opties voor schalen",
 			cti_HideCardButton = "Koop/verkoop/gebruik knoppen verbergen",
 		}
 	}

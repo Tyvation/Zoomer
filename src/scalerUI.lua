@@ -1,4 +1,6 @@
 local config = require('zoomer.config')
+local logger = require('zoomer.logger')
+local dumper = require('zoomer.dumper')
 
 config.load()
 
@@ -364,10 +366,55 @@ function create_UIBox_main_menu_buttons()
       scale_ui(result.nodes)
     end
   end
-  
+
   return result
 end
 
+--- Hook UI_definitions from lovely/setting.toml
+local first_time_load_check = false
+function G.FUNCS.create_UIBox_generic_options(definition)
+  result = definition
+  if not first_time_load_check then 
+    logger.log_debug("[G.FUNCS.create_UIBox_generic_options] Zoomer First time load create_UIBox_generic_options, ignore")
+	goto end_Option_UIBox_function
+  end
+  if not G.SETTINGS.option_settings then
+    logger.log_debug("[G.FUNCS.create_UIBox_generic_options] G.SETTINGS.option_settings is not True, ignore")
+	goto end_Option_UIBox_function
+  end
+  
+  if result and config.options_menu_scale ~= 1.0 then
+    -- Scale both the container and all buttons
+    local function scale_ui(nodes)
+	  if not nodes then return nil end
+      for keys, values in pairs(nodes) do
+		if keys == "nodes" then
+			for key, value in pairs(nodes[keys]) do
+				scale_ui(nodes[keys][key])
+			end
+		end
+		if keys == "config" then
+			if not nodes[keys] then return nil end
+			for key, value in pairs(nodes[keys]) do
+				if (key == "padding" or key == "minw" or key == "minh" or key == "maxw" or key == "r") and nodes[keys][key] ~= nil then
+					nodes[keys][key] =  nodes[keys][key] * config.options_menu_scale
+				end
+				if (key == "text" and nodes[keys][key] ~= nil) then
+					nodes[keys]["scale"] =  nodes[keys]["scale"] * config.options_menu_scale
+				end
+			end
+		end
+      end
+	  return nodes
+    end
+	result = scale_ui(result)
+  end
+  
+  ::end_Option_UIBox_function::
+  first_time_load_check = true
+  G.SETTINGS.option_settings = false
+  return result
+end
 
 -- Override info_tip_from_rows to make variation tooltips scaleable
 local orig_info_tip_from_rows = info_tip_from_rows

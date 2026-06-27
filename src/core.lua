@@ -32,6 +32,13 @@ G.FUNCS.zoomer_cycle_main_menu_scale = function(e)
     config.main_menu_scale = val
 end
 
+G.FUNCS.zoomer_cycle_options_menu_scale = function(e)
+    local val = SCALE_OPTIONS[e.to_key]
+    if not val then return end
+    logger.log_debug("options_menu_scale: " .. val)
+    config.options_menu_scale = val
+end
+
 G.FUNCS.zoomer_toggle_hide_card_buttons = function(e)
     config.hide_card_buttons = e.to_val
     logger.log_debug("hide_card_buttons: " .. tostring(config.hide_card_buttons))

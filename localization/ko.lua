@@ -24,10 +24,12 @@ return {
 			ct_Tooltip = "카드 툴팁 크기 조정",
 			ct_GameButton = "게임 버튼 크기 조정",
 			ct_MainMenu = "메인 메뉴 크기 조정",
+			ct_OptionsMenu = "옵션 메뉴 스케일",
 			ct_HideCardButton = "카드 버튼 숨기기",
 			cti_Tooltip = "툴팁 창 크기 조정",
 			cti_GameButton = "게임 버튼 크기 조정",
 			cti_MainMenu = "메인 메뉴 버튼 크기 조정",
+			cti_OptionsMenu = "확대 / 축소 옵션 창",
 			cti_HideCardButton = "구매/판매/사용 버튼 숨기기",
 		}
 	}

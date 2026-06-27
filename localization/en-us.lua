@@ -24,10 +24,12 @@ return {
 			ct_Tooltip = "Tooltip Scale",
 			ct_GameButton = "Game Button Scale",
 			ct_MainMenu = "Main Menu Scale",
+			ct_OptionsMenu = "Options Menu Scale",
 			ct_HideCardButton = "Hide Card Button",
 			cti_Tooltip = "Scale Tooltip window",
 			cti_GameButton = "Scale in-game buttons",
 			cti_MainMenu = "Scale main menu buttons",
+			cti_OptionsMenu = "Scale Options Window",
 			cti_HideCardButton = "Hide buy/sell/use buttons",
 		}
 	}

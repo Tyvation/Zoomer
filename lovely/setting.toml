@@ -17,3 +17,24 @@ if not SMODS then
     }
 end
 '''
+
+[[patches]]
+[patches.pattern]
+target = "functions/button_callbacks.lua"
+match_indent = true
+position = "after"
+pattern = '''G.FUNCS.overlay_menu  = function(args)'''
+payload = '''
+  if not args then return end
+  args.definition = G.FUNCS.create_UIBox_generic_options(args.definition)
+'''
+
+[[patches]]
+[patches.pattern]
+target = "functions/button_callbacks.lua"
+match_indent = true
+position = "after"
+pattern = '''G.FUNCS.options = function(e)'''
+payload = '''
+  G.SETTINGS.option_settings = true
+'''

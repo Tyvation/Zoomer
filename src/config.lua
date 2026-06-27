@@ -7,6 +7,7 @@ local DEFAULTS = {
     ['tooltip_scale'] = 1.0,
     ['game_buttons_scale'] = 1.0,
     ['main_menu_scale'] = 1.0,
+    ['options_menu_scale'] = 1.0,
     ['hide_card_buttons'] = false
 }
 

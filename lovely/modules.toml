@@ -41,6 +41,18 @@ before = 'main.lua'
 name = 'zoomer.core'
 
 [[patches]]
+[patches.module]
+source = 'src/json.lua'
+before = 'main.lua'
+name = 'zoomer.json'
+
+[[patches]]
+[patches.module]
+source = 'src/dumper.lua'
+before = 'main.lua'
+name = 'zoomer.dumper'
+
+[[patches]]
 [patches.copy]
 target = 'main.lua'
 position = 'append'
